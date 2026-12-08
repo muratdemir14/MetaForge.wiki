@@ -1,39 +1,45 @@
 # License Information
 
-This page provides general licensing information for MetaForge and its dependencies.
-
 ## MetaForge License
 
-For the license governing MetaForge itself, refer to the LICENSE file in the root directory of the GitHub repository.
+MetaForge is licensed under the **MIT License**.
 
-If no LICENSE file is present, do not assume that the project is licensed for unrestricted reuse, modification, or redistribution.
+Copyright (c) 2026 muratdemir14
+
+The MIT License permits users to:
+
+- Use the software.
+- Copy and distribute the software.
+- Modify the software.
+- Merge the software with other projects.
+- Publish and distribute modified versions.
+- Sublicense the software.
+- Sell copies of the software.
+
+## Conditions
+
+The original copyright notice and permission notice must be included in all copies or substantial portions of the software.
+
+## Disclaimer
+
+The software is provided "AS IS", without warranty of any kind, express or implied.
+
+The authors or copyright holders are not liable for claims, damages, or other liability arising from the use of the software.
 
 ## Third-Party Dependencies
 
-MetaForge uses several third-party libraries.
+MetaForge uses third-party libraries, including:
 
-### TagLib#
+- TagLib#
+- Magick.NET
+- iText
 
-Used for supported audio metadata operations.
+These dependencies have their own licensing terms. Their licenses are separate from the MIT License covering MetaForge itself.
 
-### Magick.NET
+In particular, iText is available under AGPLv3 or a commercial license. Review its applicable licensing requirements when distributing the application.
 
-Used for supported image metadata operations.
+## Full License
 
-### iText
+The complete license text is available in the repository's [[LICENSE file](https://github.com/muratdemir14/MetaForge/blob/main/LICENSE)].
 
-Used for PDF metadata operations.
-
-**Important:** iText is available under AGPLv3 or a commercial license. Review its licensing requirements before distributing the application.
-
-## Dependency Licensing
-
-Each third-party dependency has its own license and conditions.
-
-Developers and distributors should review the applicable license documents before using or redistributing these libraries.
-
-## Distribution
-
-The right to distribute MetaForge and its dependencies depends on the applicable project and dependency licenses.
-
-This page is informational and does not replace the official license documents.
+This page is a summary. The actual LICENSE file is the authoritative source for MetaForge's license terms.

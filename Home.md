@@ -33,17 +33,17 @@ MetaForge is a metadata management tool designed for Windows 10 and Windows 11. 
 
 ## Documentation
 
-- [[Getting Started](https://github.com/muratdemir14/MetaForge/wiki/Getting-Started)](Getting-Started)
-- [[Installation Guide](https://github.com/muratdemir14/MetaForge/wiki/Installation-Guide)](Installation-Guide)
-- [[Supported File Formats](https://github.com/muratdemir14/MetaForge/wiki/Supported-File-Formats)](Supported-File-Formats)
-- [[Metadata Editing](https://github.com/muratdemir14/MetaForge/wiki/Metadata-Editing)](Metadata-Editing)
-- [[Custom Metadata](https://github.com/muratdemir14/MetaForge/wiki/Custom-Metadata)](Custom-Metadata)
-- [[Backup & Restore](https://github.com/muratdemir14/MetaForge/wiki/Backup-and-Restore)](Backup-and-Restore)
-- [[Privacy & Security](https://github.com/muratdemir14/MetaForge/wiki/Privacy-and-Security)](Privacy-and-Security)
-- [[Troubleshooting](https://github.com/muratdemir14/MetaForge/wiki/Troubleshooting)](Troubleshooting)
-- [[FAQ](https://github.com/muratdemir14/MetaForge/wiki/FAQ)](FAQ)
-- [[Development Guide](https://github.com/muratdemir14/MetaForge/wiki/Development-Guide)](Development-Guide)
-- [[License Information](https://github.com/muratdemir14/MetaForge/wiki/License-Information)](License-Information)
+- [[Getting Started](https://github.com/muratdemir14/MetaForge/wiki/Getting-Started)]
+- [[Installation Guide](https://github.com/muratdemir14/MetaForge/wiki/Installation-Guide)]
+- [[Supported File Formats](https://github.com/muratdemir14/MetaForge/wiki/Supported-File-Formats)]
+- [[Metadata Editing](https://github.com/muratdemir14/MetaForge/wiki/Metadata-Editing)]
+- [[Custom Metadata](https://github.com/muratdemir14/MetaForge/wiki/Custom-Metadata)]
+- [[Backup & Restore](https://github.com/muratdemir14/MetaForge/wiki/Backup-and-Restore)]
+- [[Privacy & Security](https://github.com/muratdemir14/MetaForge/wiki/Privacy-and-Security)]
+- [[Troubleshooting](https://github.com/muratdemir14/MetaForge/wiki/Troubleshooting)]
+- [[FAQ](https://github.com/muratdemir14/MetaForge/wiki/FAQ)]
+- [[Development Guide](https://github.com/muratdemir14/MetaForge/wiki/Development-Guide)]
+- [[License Information](https://github.com/muratdemir14/MetaForge/wiki/License-Information)]
 
 ## Privacy
 
